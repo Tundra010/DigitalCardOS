@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "passTypeIdentifier": "pass.com.digitalcardos.demo",
+  "serialNumber": "0000001",
+  "teamIdentifier": "TEAMID",
+  "organizationName": "DigitalCardOS",
+  "description": "Digital Business Card",
+  "logoText": "DigitalCardOS",
+  "barcode": {
+    "format": "PKBarcodeFormatQR",
+    "message": "https://digitalcardos.com",
+    "messageEncoding": "utf-8"
+  }
+}

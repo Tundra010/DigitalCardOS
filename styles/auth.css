@@ -1,0 +1,91 @@
+/* === GLOBAL NEUMORPHISM AUTH STYLES === */
+
+:root {
+  --bg: #e6ebf4;
+  --shadow-light: #ffffff;
+  --shadow-dark: #c3c9d2;
+  --text: #333;
+  --accent: #3b82f6;
+}
+
+body {
+  background: var(--bg);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-wrapper {
+  width: 900px;
+  max-width: 90%;
+  padding: 60px;
+  border-radius: 30px;
+  background: var(--bg);
+  box-shadow: 20px 20px 60px var(--shadow-dark), -20px -20px 60px var(--shadow-light);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  transition: 0.5s ease;
+  position: relative;
+}
+
+.slide-in {
+  animation: slideIn 0.6s ease forwards;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.auth-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 30px;
+}
+
+.auth-panel {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.neo-input {
+  width: 100%;
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  border-radius: 16px;
+  border: none;
+  font-size: 15px;
+  background: var(--bg);
+  box-shadow: inset 6px 6px 12px var(--shadow-dark), inset -6px -6px 12px var(--shadow-light);
+  outline: none;
+  color: var(--text);
+}
+
+.neo-btn {
+  width: 100%;
+  padding: 14px 20px;
+  font-size: 15px;
+  border: none;
+  border-radius: 16px;
+  background: var(--bg);
+  color: var(--text);
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: 0.25s ease;
+  box-shadow: 6px 6px 12px var(--shadow-dark), -6px -6px 12px var(--shadow-light);
+}
+
+.neo-btn:hover {
+  box-shadow: 4px 4px 8px var(--shadow-dark), -4px -4px 8px var(--shadow-light);
+}
